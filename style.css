@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+  background: #f8f9fa;
+}
+
+h1 {
+  color: #333;
+}
+
+#players {
+  margin: 20px 0;
+}
+
+.player {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.player span {
+  font-size: 20px;
+  margin: 0 10px;
+  min-width: 100px;
+  display: inline-block;
+}
+
+button {
+  margin: 5px;
+  padding: 8px 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
