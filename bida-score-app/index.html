@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bida Score App</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <h1>🎱 Bida Score</h1>
+
+  <div id="players"></div>
+
+  <button id="addPlayer">+ Thêm người chơi</button>
+
+  <div id="timer">
+    <span id="time">30</span> giây
+    <button id="startTimer">▶ Start</button>
+    <button id="resetTimer">⟳ Reset</button>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("service-worker.js");
+    }
+  </script>
+</body>
+</html>
